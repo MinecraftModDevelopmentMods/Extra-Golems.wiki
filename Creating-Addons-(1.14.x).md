@@ -6,11 +6,9 @@ maven {
         url 'https://maven.mcmoddev.com/'
     }
 ```
-Locate the file you want to use, typically, the most recent released build. Add it as a dependency using something like the following:
+Locate the file you want to use, typically the most recent released build. Add it as a dependency using something like the following:
 ```
-compile fg.deobf(project.dependencies.create("com.mcmoddev:ExtraGolems:1.12-7.1.7") {
-        transitive = false
-    })
+TO DO
 ```
 
 ## How to add a golem
