@@ -22,7 +22,9 @@ The Bedrock Golem cannot be built and must be spawned using a custom spawn egg i
 # Mobs 
 Extra Golems adds golems that can be built out of regular blocks, usually indicated by their name. Newer versions add more golems to the game to support new blocks added by Minecraft.
 
-## 1.7.10+
+## Added in 1.7.10
+These golems are included in every version of the mod!
+
 **Bedrock Golem** (999 health, 32 attack, _indestructible_)
 
 **Clay Golem** (20 health, 2 attack)
@@ -75,7 +77,9 @@ Extra Golems adds golems that can be built out of regular blocks, usually indica
 
 **Wool Golem** (10 health, 1 attack, _all colors_)
 
-## 1.8.9+
+## Added 1.8.9
+These golems are only available for Minecraft version 1.8.9 and higher!
+
 **Crafting (Workbench) Golem** (2 attack, 26 health, _click to open Crafting grid_)
 
 **Mushroom Block Golem** (30 health, 3 attack, _plants mushrooms occasionally_) -- suggested by Delirus_the_Crux
@@ -88,7 +92,9 @@ Extra Golems adds golems that can be built out of regular blocks, usually indica
 
 **Slimy (Slime Block) Golem** (20 health, 2.5 attack, _massive knockback attack, splits in two upon death_) -- suggested by joshmja91; specials suggested by ALEXYSSSJ4
 
-## 1.10.2+
+## Added in 1.10.2
+These golems are only available for Minecraft version 1.10.2 and higher!
+
 **Bone Golem** (6.5 attack, 78 health)
 
 **Dispenser Golem** (5.2 attack, 78 health, _shoots arrows, click to refill_)
@@ -101,8 +107,12 @@ Extra Golems adds golems that can be built out of regular blocks, usually indica
 
 **Redstone Lamp Golem** (6 attack, 28 health, _right click to toggle light_)
 
-## 1.12.2+
+## Added in 1.12.2+
+These golems are only available for Minecraft version 1.12.2 and higher!
+
 **Concrete Golem** (6 attack, 38 health, _Resistance I, all colors_)
 
-## 1.14.1+
+## Added in 1.14.1
+These golems are only available for Minecraft version 1.14.1 and higher!
+
 **Coral Golem** (6 attack, 38 health, _when wet: heals occasionally. When dry: +attack but -health_) -- suggested by ALEXYSSSJ4
