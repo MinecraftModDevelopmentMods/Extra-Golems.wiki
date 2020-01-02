@@ -10,106 +10,99 @@ Crafted using 1 Golem Spell and 1 Carved Pumpkin. Place it on top of correctly b
 ![Golem Head](https://raw.githubusercontent.com/skyjay1/img/master/extragolems/golem_head.png)
 
 ## Golem Guide Book
-Crafted using 1 Carved Pumpkin and 1 Book. Functions as an in-game information book and contains brief descriptions of each golem, including their health, attack strength, and special abilities
+Crafted using 1 Carved Pumpkin and 1 Book. Functions as an in-game information book and contains brief descriptions of each golem, including its health, attack strength, special abilities, and the block required to build that golem.
 
 ![Golem Guide Book](https://raw.githubusercontent.com/skyjay1/img/master/extragolems/golem_book.png)
+
 ![Golem Guide Book GUI](https://raw.githubusercontent.com/skyjay1/img/master/extragolems/golem_book_gui.png)
 
-## Spawn Bedrock Golem
-The Bedrock Golem cannot be built and must be spawned using a custom spawn egg item. The player using the spawn egg must be in Creative Mode unless the config specifies otherwise.
+## Bedrock Golem Spawn Egg
+The Bedrock Golem cannot be built and must be spawned using a custom spawn egg item. The player using the spawn egg must be in Creative Mode unless the config specifies otherwise. Using this item on an existing Bedrock Golem will remove it.
 
 # Mobs 
 Extra Golems adds golems that can be built out of regular blocks, usually indicated by their name. Newer versions add more golems to the game to support new blocks added by Minecraft.
 
 ## 1.7.10+
-Diamond Golem (220 health, 20 attack)
+**Bedrock Golem** (999 health, 32 attack, _indestructible_)
 
-Emerald Golem (190 health, 18 attack)
+**Clay Golem** (20 health, 2 attack)
 
-Gold Golem (80 health, 8 attack, knockback resistance)
+**Coal Block Golem** (14 health, 2.5 attack, _inflicts Blindness I_)
 
-Lapis Lazuli Golem (50 health, 6 attack, gives creatures a negative potion effect)
+**Diamond Golem** (220 health, 20 attack)
 
-Sandstone Golem (15 health, 4 attack)
+**Emerald Golem** (190 health, 18 attack)
 
-Wool Golem (10 health, 1 attack, all colors)
+**Endstone Golem** (50 health, 7 attack, _teleports_)
 
-Hardened Clay Golem (22 health, 4 attack)
+**Glowstone Golem** (8 health, 12 attack, _lights up nearby area_)
 
-Obsidian Golem (120 health, 18 attack)
+**Gold Golem** (80 health, 8 attack, _knockback resistance_)
 
-Librarian (Bookshelf) Golem (28 health, 4 attack, grants itself beneficial potion effects)
+**Hardened Clay Golem** (22 health, 4 attack)
 
-Glass Golem (8 health, 14 attack)
+**Glass Golem** (8 health, 14 attack)
 
-Log Golem (20 health, 3 attack, all vanilla types)
+**Lapis Lazuli Golem** (50 health, 6 attack, _gives creatures a negative potion effect_)
 
-Clay Golem (20 health, 2 attack)
+**Librarian (Bookshelf) Golem** (28 health, 4 attack, _grants itself beneficial potion effects_)
 
+**Log Golem** (20 health, 3 attack, _all vanilla types_)
 
+**Leaf Golem** (6 health, 0.5 attack, _Regeneration I_) -- suggested by darthvader456
 
+**Melon Golem** (18 health, 1.5 attack, _plants flowers occasionally, slowly heals_) -- suggested by MageSlime
 
+**Nether Brick Golem** (25 health, 7 attack, _lights creatures on fire_)
 
+**Obsidian Golem** (120 health, 18 attack)
 
+**Packed Ice Golem** (18 health, 7 attack, _walks over water and lava by cooling/freezing blocks_)
 
-Endstone Golem (50 health, 7 attack, teleports)
+**Quartz Golem** (85 health, 8.5 attack)
 
-Glowstone Golem (8 health, 12 attack, lights up nearby area)
+**Redstone Golem** (2 attack, 18 health, _emits redstone power_)
 
-Nether Brick Golem (25 health, 7 attack, lights creatures on fire, slowly melts cobblestone)
+**Sandstone Golem** (15 health, 4 attack)
 
-Packed Ice Golem (18 health, 7 attack, walks over water and lava by cooling/freezing blocks)
+**Stained Clay Golem** (3 attack, 26 health, _all colors_)
 
-Quartz Golem (85 health, 8.5 attack)
+**Stained Glass Golem** (12 attack, 9 health, _all colors_)
 
-Sponge Golem (20 health, 2 attack, soaks up water)
+**Sponge Golem** (20 health, 2 attack, _soaks up water_)
 
+**TNT Golem** (14 health, 2.5 attack, _explodes when lit on fire, killed, and sometimes while attacking_)
 
-TNT Golem (14 health, 2.5 attack, explodes when lit on fire, killed, and sometimes while attacking)
-Added in V.1.15
+**Wool Golem** (10 health, 1 attack, _all colors_)
 
+## 1.8.9+
+**Crafting (Workbench) Golem** (2 attack, 26 health, _click to open Crafting grid_)
 
+**Mushroom Block Golem** (30 health, 3 attack, _plants mushrooms occasionally_) -- suggested by Delirus_the_Crux
 
+**Prismarine Golem** (24 health, 8 attack) -- suggested by Delirus_the_Crux
 
-Leaf Golem (6 health, 0.5 attack, Regeneration I) -- suggested by darthvader456
-Melon Golem (18 health, 1.5 attack, plants flowers occasionally, slowly heals) -- suggested by MageSlime
-Coal Block Golem (14 health, 2.5 attack, can inflict Blindness I)
-Bedrock Golem (999 health, 32 attack, indestructible. Spawn and despawn using item)
-Spawn Bedrock Golem Item (Creative-Mode only) -- use to spawn a Bedrock Golem. Use it on an existing Bedrock Golem to remove it.
-Added in V.2.05
+**Red Sandstone Golem** (15 health, 4 attack) -- suggested by Delirus_the_Crux
 
-Slimy (Slime Block) Golem (20 health, 2.5 attack, massive knockback attack, splits in two upon death) -- suggested by joshmja91; specials suggested by ALEXYSSSJ4
-Added in V.2.08
+**Sea Lantern Golem** (26 health, 4 attack, _lights up nearby area_)
 
-Prismarine Golem (24 health, 8 attack) -- suggested by Delirus_the_Crux
-Red Sandstone Golem (15 health, 4 attack) -- suggested by Delirus_the_Crux
-Mushroom Block Golem (30 health, 3 attack, plants mushrooms occasionally, click to change texture) -- suggested by Delirus_the_Crux
-Sea Lantern Golem (26 health, 4 attack, lights up nearby area)
-Added in V.1.20, 2.09, 3.03
+**Slimy (Slime Block) Golem** (20 health, 2.5 attack, _massive knockback attack, splits in two upon death_) -- suggested by joshmja91; specials suggested by ALEXYSSSJ4
 
-Redstone Golem (2 attack, 18 health, emits redstone power)
-Stained Clay Golem (3 attack, 26 health, all colors)
-Stained Glass Golem (12 attack, 9 health, all colors)
-Added in V.3.04
+## 1.10.2+
+**Bone Golem** (6.5 attack, 78 health)
 
-Crafting (Workbench) Golem (2 attack, 26 health, click to open Crafting grid)
-Added in V.6.01
+**Dispenser Golem** (5.2 attack, 78 health, _shoots arrows, click to refill_)
 
-Bone Golem (6.5 attack, 78 health)
-Magma Golem (4.5 attack, 22 health, lights mobs on fire, slowly melts cobblestone, splits in two upon death) -- specials suggested by ALEXYSSSJ4
-Nether Wart Golem (1.5 attack, 22 health, plants nether wart when on soul sand)
-Added in V.7.1.2
+**Furnace Golem** (6.5 attack, 88 health, _requires fuel to move and attack, attracted to players holding coal_)
 
-Concrete Golem (6 attack, 38 health, Resistance I, all colors)
-Added in V.7.1.5
+**Magma Golem** (4.5 attack, 22 health, _lights mobs on fire, slowly melts cobblestone, splits in two upon death_) -- specials suggested by ALEXYSSSJ4
 
-Redstone Lamp Golem (6 attack, 28 health, right click to toggle light)
-Added in V.9.0.2
+**Nether Wart Golem** (1.5 attack, 22 health, _plants nether wart on soul sand_)
 
-Coral Golem (6 attack, 38 health, when wet: heals occasionally. When dry: +attack but -health) -- suggested by ALEXYSSSJ4
-Added in V.7.1.7 and 9.0.3
+**Redstone Lamp Golem** (6 attack, 28 health, _right click to toggle light_)
 
-Furnace Golem (6.5 attack, 88 health, requires fuel to move and attack, attracted to players holding coal) -- suggested by multiple users
-Added in V.6.3.0, 7.1.8, and 9.0.5
+## 1.12.2+
+**Concrete Golem** (6 attack, 38 health, _Resistance I, all colors_)
 
-Dispenser Golem (5.2 attack, 78 health, shoots arrows, click to refill)
+## 1.14.1+
+**Coral Golem** (6 attack, 38 health, _when wet: heals occasionally. When dry: +attack but -health_) -- suggested by ALEXYSSSJ4
