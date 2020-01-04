@@ -16,4 +16,6 @@ Crafted using 1 Carved Pumpkin and 1 Book. Functions as an in-game information b
 ![Golem Guide Book GUI](https://raw.githubusercontent.com/skyjay1/img/master/extragolems/golem_book_gui.png)
 
 # Bedrock Golem Spawn Egg
-The Bedrock Golem cannot be built and must be spawned using a custom spawn egg item. The player using the spawn egg must be in Creative Mode unless the config specifies otherwise. Using this item on an existing Bedrock Golem will remove it.
+The Bedrock Golem cannot be built and must be spawned using a custom spawn egg item. The player using the spawn egg must be in Creative Mode unless the config specifies otherwise. 
+
+Using the item will spawn a Bedrock Golem. Using the item on an existing Bedrock Golem will remove it.
