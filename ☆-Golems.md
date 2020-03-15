@@ -94,3 +94,12 @@ These golems are only available for Minecraft version 1.12.2 and higher!
 These golems are only available for Minecraft version 1.14 and higher!
 
 **Coral Golem** (6 attack, 38 health, _when wet: heals occasionally. When dry: +attack but -health_) -- suggested by ALEXYSSSJ4
+
+## Added in 1.15
+These golems are only available for Minecraft version 1.15 and higher!
+
+**Honey Golem** (1 attack, 42 health, _sticky, splits in two upon death_)
+
+**Honeycomb Golem** (2 attack, 68 health, _can summon bees when hurt_)
+
+**Dried Kelp** Golem (2 attack, 34 health)
