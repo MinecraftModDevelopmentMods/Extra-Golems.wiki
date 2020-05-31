@@ -103,3 +103,11 @@ These golems are only available for Minecraft version 1.15 and higher!
 **Honeycomb Golem** (2 attack, 68 health, _can summon bees when hurt_)
 
 **Dried Kelp** Golem (2 attack, 34 health)
+
+**Polished Andesite** Golem (6 attack, 52 health)
+
+**Polished Diorite** Golem (6 attack, 50 health)
+
+**Polished Granite** Golem (5.2 attack, 58 health)
+
+**Smooth Stone** Golem (5.4 attack, 60 health)
