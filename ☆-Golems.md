@@ -111,3 +111,20 @@ These golems are only available for Minecraft version 1.15 and higher!
 **Polished Granite** Golem (5.2 attack, 58 health)
 
 **Smooth Stone** Golem (5.4 attack, 60 health)
+
+## Added in 1.16
+These golems are only available for Minecraft version 1.16 and higher!
+
+**Basalt Golem** (6.8 attack, 58 health, _fireproof_)
+
+**Blackstone Golem** (6.8 attack, 58 health, _fireproof_)
+
+**Crimson Stem Golem** (3 attack, 24 health, _fireproof_)
+
+**Crying Obsidian Golem** (18.9 attack, 106 health, _fireproof, blast resistance_)
+
+**Netherite Golem** (28 attack, 298 health, _fireproof, damage resistance_)
+
+**Shroomlight Golem** (3 attack, 24 health, _fireproof, gives light_)
+
+**Warped Stem Golem** (3 attack, 40 health, _fireproof_)
