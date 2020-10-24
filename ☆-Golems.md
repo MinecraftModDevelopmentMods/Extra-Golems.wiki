@@ -127,4 +127,6 @@ These golems are only available for Minecraft version 1.16 and higher!
 
 **Shroomlight Golem** (3 attack, 24 health, _fireproof, gives light_)
 
+**Textured Golem** (6 attack, 76 health, _texture defined via commands_)
+
 **Warped Stem Golem** (3 attack, 40 health, _fireproof_)
