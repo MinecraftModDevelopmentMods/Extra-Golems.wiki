@@ -29,8 +29,10 @@ Remember, the texture defined in the NBT _must_ be in "quotation marks" and _mus
 # Reference
 
 For easy reference, here are some decimal colors commonly used for vines:
-* green = 8626266
+* green = 8626266 
 * blue = 23157
+* dark blue = 2070638
 * red = 11543845
 * aqua = 2070638
 * brown = 5127460
+* purple = 5121902
