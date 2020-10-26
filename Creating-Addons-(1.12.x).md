@@ -8,7 +8,7 @@ maven {
 ```
 Locate the file you want to use, typically, the most recent released build. Add it as a dependency using something like the following:
 ```
-deobfCompile ("com.mcmoddev:ExtraGolems:1.12-7.1.7+") {
+deobfCompile ("com.mcmoddev:ExtraGolems:1.12-7.1.9+") {
         exclude group: 'mezz.jei'
     }
 ```
