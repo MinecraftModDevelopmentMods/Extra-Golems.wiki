@@ -92,7 +92,22 @@ Each multitexture entry specifies the following:
 
 #### Multitexture data example
 ```
-TO DO
+"multitexture": {
+  "texture_count": 2,
+  "textures": {
+    "0": {
+      "blocks": [
+        "minecraft:mushroom_stem",
+        "minecraft:brown_mushroom_block"
+      ],
+      "loot_table": "golems:mushroom/brown"
+    },
+    "1": {
+      "blocks": "minecraft:red_mushroom_block",
+      "loot_table": "golems:mushroom/red"
+    }
+  }
+}
 ```
 
 [Return to top](#contents)
