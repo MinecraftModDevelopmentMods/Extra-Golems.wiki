@@ -501,8 +501,8 @@ This file is stored as `assets/<mod_id>/golem_models/<material>.json`. `<mod_id>
 [Return to top](#contents)
 
 ## Resource format
-- `base` (Required if not multitexture): The block texture or prefabricated entity texture to use for the golem. For example, the resource location `minecraft:clay` would create a texture using the image at `assets/minecraft/textures/block/clay.png`. The resource location `#golems:dispenser` would directly use the image at `assets/golems/textures/entity/dispenser.png`. The `#` indicates a prefabricated entity texture.
-- `base_template` (Optional): Used to create golem textures that use more than one block texture (such as the Mushroom Golem and Wool Golem). Accepts a resource location *without* the `#` prefix. Defaults to `"golems:template"` which resolves to `assets/golems/textures/entity/template.png`. Defaults to `"golems:template"`.
+- `base` (Required if not multitexture): The block texture or prefabricated entity texture to use for the golem. For example, the resource location `minecraft:clay` would create a texture using the image at `assets/minecraft/textures/block/clay.png`. The resource location `#golems:dispenser` would directly use the image at `assets/golems/textures/entity/golem/dispenser.png`. The `#` indicates a prefabricated entity texture.
+- `base_template` (Optional): Used to create golem textures that use more than one block texture (such as the Mushroom Golem and Wool Golem). Accepts a resource location *without* the `#` prefix. Defaults to `"golems:template"` which resolves to `assets/golems/textures/entity/golem/template.png`. Defaults to `"golems:template"`.
 - `base_color` (Optional): Colorizes the texture. Accepts a decimal version of a hex color. Defaults to `-1` which means "no color".
 - `base_light` (Optional): `true` to display the golem's texture without lighting (glows in the dark). Defaults to `false` to use ambient lighting.
 - `use_biome_color` (Optional): `true` to colorize based on the current biome foliage color. Defaults to `false`. Used in Leaves Golem.
@@ -512,7 +512,7 @@ This file is stored as `assets/<mod_id>/golem_models/<material>.json`. `<mod_id>
 [Return to top](#contents)
 
 ### Layer
-- `texture` (Required): The block texture or prefabricated entity texture to use for the golem. For example, `#golems:layer/vines` resolves to the image at `assets/golems/textures/entity/layer/vines.png`.
+- `texture` (Required): The block texture or prefabricated entity texture to use for the golem. For example, `#golems:layer/vines` resolves to the image at `assets/golems/textures/entity/golem/layer/vines.png`.
 - `template` (Optional): Used to create golem textures that use more than one block texture (such as the Mushroom Golem and Wool Golem). Accepts a resource location *without* the `#` prefix. Defaults to `"golems:template"`.
 - `color` (Optional): Colorizes the layer. Accepts a decimal version of a hex color. Defaults to `-1` which means "no color"
 - `light` (Optional): `true` to display the layer without lighting (glows in the dark). Defaults to `false` to use ambient lighting.
@@ -541,7 +541,7 @@ Here is a complete example of a valid golem resource JSON.
 2. The default template is used, with no color, no biome color, no forced lighting, and no transparency.
 3. Texture ID 0 uses the image at `assets/minecraft/textures/block/copper_block.png`, and so on for the other texture IDs.
 4. The golem has 3 layers:
-  - `#golems:layer/crying_obsidian`: Uses the image at `assets/golems/textures/entity/layer/crying_obsidian.png` with forced lighting (glows in the dark)
+  - `#golems:layer/crying_obsidian`: Uses the image at `assets/golems/textures/entity/golem/layer/crying_obsidian.png` with forced lighting (glows in the dark)
   - `#golems:layer/vines`: Uses the (normally grayscale) vines layer with color 8626266 (hex color #83A05A) and no forced lighting.
   - `#golems:layer/eyes/eyes`: Uses the default eyes texture with no color and no forced lighting.
 ```
