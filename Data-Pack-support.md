@@ -1,5 +1,5 @@
 # Introduction
-Extra Golems for 1.17.1+ allows users to add golems using data packs and resource packs. Each golem is defined by two JSON files. By simply adding these files, any golem imaginable can appear in-game!
+Extra Golems for 1.16.5+ allows users to add golems using data packs and resource packs. Each golem is defined by two JSON files. By simply adding these files, you can customize your Extra Golems experience!
 
 # Contents
 - [Data file](#data-file)
@@ -494,9 +494,9 @@ Loot table explanations and tools:
 [Return to top](#contents)
 
 # Resource file
-The second file required for a golem is the JSON that defines how it is rendered in-game (texture, vines, eyes, color, etc.). This information is only present on the client when using multiplayer. These files are stored in a resource pack.
+The second file required for a golem is the JSON that defines how it is rendered in-game (texture, vines, eyes, color, etc.). This information is synced from the server to the client. These files are stored in a data pack.
 
-This file is stored as `assets/<mod_id>/golem_models/<material>.json`. `<mod_id>` is a unique namespace for the golem and must match the mod_id from the data file. `<material>` is a block or material and must match the material from the data file.
+This file is stored as `data/<mod_id>/golem_models/<material>.json`. `<mod_id>` is a unique namespace for the golem and must match the mod_id from the data file. `<material>` is a block or material and must match the material from the data file.
 
 [Return to top](#contents)
 
@@ -507,6 +507,8 @@ This file is stored as `assets/<mod_id>/golem_models/<material>.json`. `<mod_id>
 - `base_light` (Optional): `true` to display the golem's texture without lighting (glows in the dark). Defaults to `false` to use ambient lighting.
 - `use_biome_color` (Optional): `true` to colorize based on the current biome foliage color. Defaults to `false`. Used in Leaves Golem.
 - `translucent` (Optional): `true` if the block or entity texture is translucent.
+- `eyes` (Optional): A simple [layer](#layer) for the golem eyes. Defaults to `golems:layer/eyes/eyes`.
+- `layers` (Required): A simple [layer](#layer) for the golem vines. Defaults to `golems:layer/vines` with color value `8626266`.
 - `layers` (Required): A list of simple [layer](#layer)s, such as vines, eyes, or decoration.
 
 [Return to top](#contents)
@@ -540,10 +542,10 @@ Here is a complete example of a valid golem resource JSON.
 1. The first entry (`base`) is ignored because `multitexture` defines a map of texture IDs to `base` block textures.
 2. The default template is used, with no color, no biome color, no forced lighting, and no transparency.
 3. Texture ID 0 uses the image at `assets/minecraft/textures/block/copper_block.png`, and so on for the other texture IDs.
-4. The golem has 3 layers:
+4. The golem has no vines. This is indicated by an empty layer `{}`
+5. The golem has normal eyes with no color and no forced lighting. This is the default setting when `eyes` is omitted.
+6. The golem has one additional layer:
   - `#golems:layer/crying_obsidian`: Uses the image at `assets/golems/textures/entity/golem/layer/crying_obsidian.png` with forced lighting (glows in the dark)
-  - `#golems:layer/vines`: Uses the (normally grayscale) vines layer with color 8626266 (hex color #83A05A) and no forced lighting.
-  - `#golems:layer/eyes/eyes`: Uses the default eyes texture with no color and no forced lighting.
 ```
 {
   "base": "minecraft:copper_block",
@@ -559,18 +561,12 @@ Here is a complete example of a valid golem resource JSON.
       "2": "minecraft:weathered_copper",
       "3": "minecraft:oxidized_copper"
     }
-  }
+  },
+  "vines": {},
   "layers": [
     {
       "texture": "#golems:layer/crying_obsidian",
       "light": true
-    },
-    {
-      "texture": "#golems:layer/vines",
-      "color": 8626266
-    },
-    {
-      "texture": "#golems:layer/eyes/eyes"
     }
   ]
 }
