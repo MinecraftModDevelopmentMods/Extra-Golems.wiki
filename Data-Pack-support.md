@@ -1,47 +1,28 @@
 # Introduction
 Extra Golems for 1.16.5+ allows users to add golems using data packs and resource packs. Each golem is defined by two JSON files. By simply adding these files, you can customize your Extra Golems experience!
 
-# Contents
-- [Data file](#data-file)
-  - [Data format](#data-format)
-    - [Attributes](#attributes)
-    - [Multitexture data](#multitexture-data)
-      - [Multitexture data entry](#multitexture-data-entry)
-      - [Multitexture data example](#multitexture-data-example)
-    - [Behavior](#behavior)
-      - [Behavior entry](#behavior-entry)
-        - [AOE Dry](#aoe-dry)
-        - [AOE Freeze](#aoe-freeze)
-        - [AOE Grow](#aoe-grow)
-        - [Burn In Sun](#burn-in-sun)
-        - [Change Texture](#change-texture)
-        - [Crafting Menu](#crafting-menu)
-        - [Explode](#explode)
-        - [Follow](#follow)
-        - [Hurt](#hurt)
-        - [Attack](#attack)
-        - [Place Blocks](#place-blocks)
-        - [Passive Effect](#passive-effect)
-        - [Shoot Arrows](#shoot-arrows)
-        - [Split On Death](#split-on-death)
-        - [Teleport](#teleport)
-        - [Tempt](#tempt)
-        - [Use Fuel](#use-fuel)
-      - [Behavior example](#behavior-example)
-  - [Data format example](#data-format-example)
-- [Loot table](#loot-table)
-- [Resource file](#resource-file)
-  - [Resource format](#resource-format)
-    - [Layer](#layer)
-    - [Multitexture resource](#multitexture-resource)
-  - [Resource format example](#resource-format-example)
-
 # Data file
 The first file required for a golem is the JSON that defines its attributes and behavior (health, attack damage, building blocks, multitexture settings, AI, etc.). This information is sent from the server to the client when using multiplayer. These files are stored in a data pack.
 
 This file is stored as `data/<mod_id>/golem_stats/<material>.json`. `<mod_id>` is a unique namespace for the golem. `<material>` is a block or material, but can be anything so long as the name is unique.
 
-[Return to top](#contents)
+[Return to top](#introduction)
+
+# Removing golems
+To remove a golem, you can create a data pack with empty JSON files for each of the golems you would like to remove. The JSON file should be saved as `data/<mod_id>/golem_stats/<material>.json` where `<material>` is the ID of the golem to remove. The contents of the file should be empty curly braces:
+
+```
+{}
+```
+
+In some versions of Extra Golems, the `attributes` field is required:
+```
+{
+  "attributes": {}
+}
+```
+
+[Return to top](#introduction)
 
 ## Data format
 Here is a list of all accepted values in the data file.
@@ -56,7 +37,7 @@ Here is a list of all accepted values in the data file.
 - `multitexture` (Optional): The multiple textures settings of the golem. See [Multitexture data](#multitexture-data)
 - `behavior` (Optional): The list of the golem's behaviors. See [Behavior](#behavior)
 
-[Return to top](#contents)
+[Return to top](#introduction)
 
 ### Attributes
 The attributes of the golem. Contains the following values:
@@ -72,7 +53,7 @@ The attributes of the golem. Contains the following values:
 - `hurt_by_water` (Optional): Whether the golem takes damage when in water or rain. Defaults to `false`.
 - `hurt_by_heat` (Optional): Whether the golem takes damage when in warm biomes. Defaults to `false`.
 
-[Return to top](#contents)
+[Return to top](#introduction)
 
 ### Multitexture data
 When the `multitexture` value is added to a data file, the golem is able to change textures. This makes it easier to create golems that have identical stats and behavior but have different textures. Here are the values that are used:
@@ -80,7 +61,7 @@ When the `multitexture` value is added to a data file, the golem is able to chan
 - `cycle` (Optional):  Whether the golem changes to the next texture when clicked on by the player. Defaults to `false`.
 - `textures` (Required): A map of texture IDs, along with various settings associated with each one. Each value is in the form `"<texture_id>": <entry>`. See [Multitexture data entry](#multitexture-data-entry)
 
-[Return to top](#contents)
+[Return to top](#introduction)
 
 #### Multitexture data entry
 Each multitexture entry specifies the following:
@@ -88,7 +69,7 @@ Each multitexture entry specifies the following:
 - `loot_table` (Optional): The loot table resource location to use when the golem with this texture is killed. If unspecified, the golem's main loot table is used. See (Loot table)[#loot-table].
 - `light` (Optional): The light provided by the golem when it has this texture. Can only be used if `glow` was defined earlier to specify a maximum light level. Defaults to `0`.
 
-[Return to top](#contents)
+[Return to top](#introduction)
 
 #### Multitexture data example
 ```
@@ -110,12 +91,12 @@ Each multitexture entry specifies the following:
 }
 ```
 
-[Return to top](#contents)
+[Return to top](#introduction)
 
 ### Behavior
 This list is used to add special behavior to the golem such as shooting arrows, passive potion effects, lighting enemies on fire, freezing water, and more. Multiple behaviors of the same type can be added, but some behaviors will only use the first entry (for example, the crafting menu behavior).
 
-[Return to top](#contents)
+[Return to top](#introduction)
 
 #### Behavior entry
 - `type` (Required): Determines which behavior is added to the golem and what other information will be needed. Accepts a resource location ID of a behavior. Acceptable values are listed below. 
@@ -137,7 +118,7 @@ This list is used to add special behavior to the golem such as shooting arrows, 
   - [`golems:tempt`](#tempt): Causes the golem to follow players who are holding specific items
   - [`golems:use_fuel`](#use_fuel): Causes the golem to require fuel to move and attack
 
-[Return to top](#contents)
+[Return to top](#introduction)
 
 ##### AOE Dry
 Allows the golem to remove water/waterlogged blocks.
@@ -404,7 +385,7 @@ Here is an example of a golem with 5 behaviors.
 ]
 ```
 
-[Return to top](#contents)
+[Return to top](#introduction)
 
 ## Data format example
 Here is a complete example of a valid golem data JSON.
@@ -480,7 +461,7 @@ Here is a complete example of a valid golem data JSON.
 }
 ```
 
-[Return to top](#contents)
+[Return to top](#introduction)
 
 # Loot table
 Loot tables are expected to be saved as `data/<mod_id>/loot_tables/entities/<material>.json`. `<mod_id>` is the namespace for the golem. `<material>` is the material of the golem.
@@ -491,14 +472,14 @@ Loot table explanations and tools:
 - [https://minecraft.fandom.com/wiki/Loot_table](https://minecraft.fandom.com/wiki/Loot_table)
 - [Loot table generator](https://misode.github.io/loot-table/)
 
-[Return to top](#contents)
+[Return to top](#introduction)
 
 # Resource file
 The second file required for a golem is the JSON that defines how it is rendered in-game (texture, vines, eyes, color, etc.). This information is synced from the server to the client. These files are stored in a data pack.
 
 This file is stored as `data/<mod_id>/golem_models/<material>.json`. `<mod_id>` is a unique namespace for the golem and must match the mod_id from the data file. `<material>` is a block or material and must match the material from the data file.
 
-[Return to top](#contents)
+[Return to top](#introduction)
 
 ## Resource format
 - `base` (Required if not multitexture): The block texture or prefabricated entity texture to use for the golem. For example, the resource location `minecraft:clay` would create a texture using the image at `assets/minecraft/textures/block/clay.png`. The resource location `#golems:dispenser` would directly use the image at `assets/golems/textures/entity/golem/dispenser.png`. The `#` indicates a prefabricated entity texture.
@@ -511,7 +492,7 @@ This file is stored as `data/<mod_id>/golem_models/<material>.json`. `<mod_id>` 
 - `layers` (Required): A simple [layer](#layer) for the golem vines. Defaults to `golems:layer/vines` with color value `8626266`.
 - `layers` (Required): A list of simple [layer](#layer)s, such as vines, eyes, or decoration.
 
-[Return to top](#contents)
+[Return to top](#introduction)
 
 ### Layer
 - `texture` (Required): The block texture or prefabricated entity texture to use for the golem. For example, `#golems:layer/vines` resolves to the image at `assets/golems/textures/entity/golem/layer/vines.png`.
@@ -529,13 +510,13 @@ Common colors for the vines layer:
 - brown = 5127460
 - purple = 5121902
 
-[Return to top](#contents)
+[Return to top](#introduction)
 
 ### Multitexture resource
 When the `multitexture` value is added to a data file, it must also be added to the assets file to determine which texture ID uses which texture image. There is only one entry
 - `base_map` (Required): A map of texture IDs to the block or entity image associated with that texture ID. Uses the same format as [Resource format](#resource-format) `base` to accept either a block texture or a prefabricated entity texture.
 
-[Return to top](#contents)
+[Return to top](#introduction)
 
 ## Resource format example
 Here is a complete example of a valid golem resource JSON. 
@@ -572,4 +553,4 @@ Here is a complete example of a valid golem resource JSON.
 }
 ```
 
-[Return to top](#contents)
+[Return to top](#introduction)
