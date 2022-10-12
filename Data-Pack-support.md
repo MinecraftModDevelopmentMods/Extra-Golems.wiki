@@ -489,7 +489,7 @@ This file is stored as `data/<mod_id>/golem_models/<material>.json`. `<mod_id>` 
 - `use_biome_color` (Optional): `true` to colorize based on the current biome foliage color. Defaults to `false`. Used in Leaves Golem.
 - `translucent` (Optional): `true` if the block or entity texture is translucent.
 - `eyes` (Optional): A simple [layer](#layer) for the golem eyes. Defaults to `golems:layer/eyes/eyes`.
-- `layers` (Required): A simple [layer](#layer) for the golem vines. Defaults to `golems:layer/vines` with color value `8626266`.
+- `vines` (Required): A simple [layer](#layer) for the golem vines. Defaults to `golems:layer/vines` with color value `8626266`.
 - `layers` (Required): A list of simple [layer](#layer)s, such as vines, eyes, or decoration.
 
 [Return to top](#introduction)
