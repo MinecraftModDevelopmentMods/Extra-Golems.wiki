@@ -2,7 +2,7 @@
 Extra Golems for 1.16.5+ allows users to add golems using data packs and resource packs. Each golem is defined by two JSON files. By simply adding these files, you can customize your Extra Golems experience!
 
 # Removing golems
-To remove a golem, you can create a data pack with empty JSON files for each of the golems you would like to remove. The JSON file should be saved as `data/<mod_id>/golem_stats/<material>.json` where `<material>` is the ID of the golem to remove. See [Data file](#data-file) for more details. The contents of the file should be empty curly braces:
+To remove a golem, you can create a data pack with empty JSON files for each of the golems you would like to remove. The JSON file should be saved as `data/<pack_id>/golems/golem_stats/<material>.json` where `<material>` is the ID of the golem to remove. See [Data file](#data-file) for more details. The contents of the file should be empty curly braces:
 
 ```
 {}
@@ -20,7 +20,7 @@ In some versions of Extra Golems, the `attributes` field is required:
 # Data file
 The first file required for a golem is the JSON that defines its attributes and behavior (health, attack damage, building blocks, multitexture settings, AI, etc.). This information is sent from the server to the client when using multiplayer. These files are stored in a data pack.
 
-This file is stored as `data/<mod_id>/golem_stats/<material>.json`. `<mod_id>` is a unique namespace for the golem. `<material>` is a block or material, but can be anything so long as the name is unique.
+This file is stored as `data/<pack_id>/golems/golem_stats/<material>.json`. `<pack_id>` is a unique namespace for the golem. `<material>` is a block or material, but can be anything so long as the name is unique.
 
 [Return to top](#introduction)
 
@@ -464,7 +464,7 @@ Here is a complete example of a valid golem data JSON.
 [Return to top](#introduction)
 
 # Loot table
-Loot tables are expected to be saved as `data/<mod_id>/loot_tables/entities/<material>.json`. `<mod_id>` is the namespace for the golem. `<material>` is the material of the golem.
+Loot tables are expected to be saved as `data/<pack_id>/loot_tables/entities/<material>.json`. `<pack_id>` is the namespace for the golem. `<material>` is the material of the golem.
 
 For multitexture golems, the loot table can be specified per-texture. If no texture is specified, the above loot table will be expected.
 
@@ -477,7 +477,7 @@ Loot table explanations and tools:
 # Resource file
 The second file required for a golem is the JSON that defines how it is rendered in-game (texture, vines, eyes, color, etc.). This information is synced from the server to the client. These files are stored in a data pack.
 
-This file is stored as `data/<mod_id>/golem_models/<material>.json`. `<mod_id>` is a unique namespace for the golem and must match the mod_id from the data file. `<material>` is a block or material and must match the material from the data file.
+This file is stored as `data/<pack_id>/golems/golem_models/<material>.json`. `<pack_id>` is a unique namespace for the golem and must match the pack_idfrom the data file. `<material>` is a block or material and must match the material from the data file.
 
 [Return to top](#introduction)
 
